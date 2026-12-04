@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Hey, I am Khuong. AI Developer, backend and AI infrastructure">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#0d1b2a"/><stop offset="1" stop-color="#0f3d3a"/></linearGradient>
+<linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#7ee8c7"/></linearGradient>
+</defs>
+<rect width="900" height="270" rx="16" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="899" height="269" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<rect x="40" y="32" width="268" height="28" rx="14" fill="#ffffff" fill-opacity="0.07"/>
+<circle cx="58" cy="46" r="4" fill="#3ddc97"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="72" y="50" font-size="12.5" fill="#b8c4d6">open to work · Ho Chi Minh City</text>
+</g>
+<text x="40" y="132" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="url(#ttl)">Hey, I'm Khuong.</text>
+<text x="42" y="166" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#8fa3bd">AI Developer · Backend &amp; AI Infrastructure</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19">
+<text x="40" y="205" fill="#3ddc97">~ ❯</text>
+<clipPath id="c0"><rect x="84" y="183" width="0" height="30"><animate attributeName="width" values="0.0;11.4;22.8;34.2;45.6;57.0;68.4;79.8;91.2;102.6;114.0;125.4;136.8;148.2;159.6;171.0;182.4;193.8;205.2;216.6;228.0;239.4;250.8;262.2;273.6;285.0;296.4;0.0" keyTimes="0.0000;0.0195;0.0256;0.0318;0.0379;0.0441;0.0503;0.0564;0.0626;0.0687;0.0749;0.0810;0.0872;0.0933;0.0995;0.1056;0.1118;0.1179;0.1241;0.1303;0.1364;0.1426;0.1487;0.1549;0.1610;0.1672;0.1733;0.2867" dur="15s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>
+<text x="84" y="205" fill="#e6edf7" clip-path="url(#c0)" xml:space="preserve">building AI agents &amp; tools</text>
+<rect y="187" width="9" height="22" fill="#3ddc97" x="84"><animate attributeName="x" values="84.0;95.4;106.8;118.2;129.6;141.0;152.4;163.8;175.2;186.6;198.0;209.4;220.8;232.2;243.6;255.0;266.4;277.8;289.2;300.6;312.0;323.4;334.8;346.2;357.6;369.0;380.4;84.0" keyTimes="0.0000;0.0195;0.0256;0.0318;0.0379;0.0441;0.0503;0.0564;0.0626;0.0687;0.0749;0.0810;0.0872;0.0933;0.0995;0.1056;0.1118;0.1179;0.1241;0.1303;0.1364;0.1426;0.1487;0.1549;0.1610;0.1672;0.1733;0.2867" dur="15s" calcMode="discrete" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" keyTimes="0;0.2933" dur="15s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<clipPath id="c1"><rect x="84" y="183" width="0" height="30"><animate attributeName="width" values="0.0;11.4;22.8;34.2;45.6;57.0;68.4;79.8;91.2;102.6;114.0;125.4;136.8;148.2;159.6;171.0;182.4;193.8;205.2;216.6;228.0;239.4;250.8;262.2;273.6;285.0;296.4;307.8;0.0" keyTimes="0.0000;0.3526;0.3585;0.3644;0.3704;0.3763;0.3822;0.3881;0.3941;0.4000;0.4059;0.4119;0.4178;0.4237;0.4296;0.4356;0.4415;0.4474;0.4533;0.4593;0.4652;0.4711;0.4770;0.4830;0.4889;0.4948;0.5007;0.5067;0.6200" dur="15s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>
+<text x="84" y="205" fill="#e6edf7" clip-path="url(#c1)" xml:space="preserve">backend &amp; AI infrastructure</text>
+<rect y="187" width="9" height="22" fill="#3ddc97" x="84"><animate attributeName="x" values="84.0;95.4;106.8;118.2;129.6;141.0;152.4;163.8;175.2;186.6;198.0;209.4;220.8;232.2;243.6;255.0;266.4;277.8;289.2;300.6;312.0;323.4;334.8;346.2;357.6;369.0;380.4;391.8;84.0" keyTimes="0.0000;0.3526;0.3585;0.3644;0.3704;0.3763;0.3822;0.3881;0.3941;0.4000;0.4059;0.4119;0.4178;0.4237;0.4296;0.4356;0.4415;0.4474;0.4533;0.4593;0.4652;0.4711;0.4770;0.4830;0.4889;0.4948;0.5007;0.5067;0.6200" dur="15s" calcMode="discrete" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3333;0.6267" dur="15s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<clipPath id="c2"><rect x="84" y="183" width="0" height="30"><animate attributeName="width" values="0.0;11.4;22.8;34.2;45.6;57.0;68.4;79.8;91.2;102.6;114.0;125.4;136.8;148.2;159.6;171.0;182.4;193.8;205.2;216.6;228.0;239.4;250.8;262.2;273.6;285.0;296.4;307.8;319.2;330.6;0.0" keyTimes="0.0000;0.6855;0.6910;0.6966;0.7021;0.7076;0.7131;0.7186;0.7241;0.7297;0.7352;0.7407;0.7462;0.7517;0.7572;0.7628;0.7683;0.7738;0.7793;0.7848;0.7903;0.7959;0.8014;0.8069;0.8124;0.8179;0.8234;0.8290;0.8345;0.8400;0.9533" dur="15s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>
+<text x="84" y="205" fill="#e6edf7" clip-path="url(#c2)" xml:space="preserve">VinUni AI in Action · Level 3</text>
+<rect y="187" width="9" height="22" fill="#3ddc97" x="84"><animate attributeName="x" values="84.0;95.4;106.8;118.2;129.6;141.0;152.4;163.8;175.2;186.6;198.0;209.4;220.8;232.2;243.6;255.0;266.4;277.8;289.2;300.6;312.0;323.4;334.8;346.2;357.6;369.0;380.4;391.8;403.2;414.6;84.0" keyTimes="0.0000;0.6855;0.6910;0.6966;0.7021;0.7076;0.7131;0.7186;0.7241;0.7297;0.7352;0.7407;0.7462;0.7517;0.7572;0.7628;0.7683;0.7738;0.7793;0.7848;0.7903;0.7959;0.8014;0.8069;0.8124;0.8179;0.8234;0.8290;0.8345;0.8400;0.9533" dur="15s" calcMode="discrete" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6667;0.9600" dur="15s" calcMode="discrete" repeatCount="indefinite"/></rect>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<rect x="590" y="44" width="270" height="170" rx="12" fill="#06101c" fill-opacity="0.75" stroke="#ffffff" stroke-opacity="0.1"/>
+<circle cx="610" cy="64" r="5" fill="#ff5f56"/><circle cx="628" cy="64" r="5" fill="#ffbd2e"/><circle cx="646" cy="64" r="5" fill="#27c93f"/>
+<text x="840" y="68" font-size="11" fill="#5d718c" text-anchor="end">~/projects</text>
+<g font-size="15" fill="#d6e2f2">
+<circle cx="614" cy="104" r="3.5" fill="#3ddc97"/><text x="628" y="109">spiritup</text><text x="840" y="109" font-size="11" fill="#5d718c" text-anchor="end">2nd place</text>
+<circle cx="614" cy="138" r="3.5" fill="#3ddc97"/><text x="628" y="143">nextpect</text><text x="840" y="143" font-size="11" fill="#5d718c" text-anchor="end">tech lead</text>
+<circle cx="614" cy="172" r="3.5" fill="#3ddc97"/><text x="628" y="177">dex_application</text><text x="840" y="177" font-size="11" fill="#5d718c" text-anchor="end">web3</text>
+</g>
+<text x="840" y="240" font-size="11" fill="#5d718c" text-anchor="end">github.com/dangkhuong14</text>
+</g>
+</svg>
