@@ -35,6 +35,14 @@ I'm looking for **AI Developer** and **Full Stack** roles.
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=dangkhuong14&theme=dark&hide_border=true" alt="GitHub streak">
 </p>
 
+## 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dangkhuong14/dangkhuong14/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dangkhuong14/dangkhuong14/output/github-snake.svg">
+  <img alt="Snake animation eating my GitHub contributions" src="https://raw.githubusercontent.com/dangkhuong14/dangkhuong14/output/github-snake-dark.svg">
+</picture>
+
 ## 📫 Get in touch
 
 [LinkedIn](https://www.linkedin.com/in/maidangkhuong/) · Always happy to talk about AI agents, backend systems and data infrastructure.
